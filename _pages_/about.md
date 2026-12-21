@@ -24,6 +24,7 @@ My research interests focus on:
 Email: jyang265[at]uic[dot]edu
 
 ## 🔥 News
+- *2026.12*: 🎉🎉 Two papers (LastOPD and Latent-MOPD) are accepted by ICLR 2027!
 - *2026.09*: 🎉🎉 One benchmark paper is accepted by NeurIPS 2026!
 - *2026.04*: 🎉🎉 One paper is accepted by ICML 2026!
 - *2026.01*: 🎉🎉 Two papers are accepted by ICLR 2026!
@@ -59,7 +60,7 @@ TimeEvo: Failure-Driven Self-Evolution of a Time Series Agent
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='../files/pic/paper/LastOPD.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR, 2027</div><img src='../files/pic/paper/LastOPD.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 LastOPD: Taming Collapse in Latent On-Policy Distillation
@@ -83,7 +84,7 @@ Muyang Li\*, <strong><u>Jie Yang* (co-first)</u></strong>, Zhengyu Fang, Junchao
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='../files/pic/paper/Latent-MOPD.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR, 2027</div><img src='../files/pic/paper/Latent-MOPD.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Latent-MOPD: Latent Multi-Teacher On-Policy Distillation
